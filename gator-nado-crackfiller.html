@@ -74,30 +74,30 @@
 
 <!-- PROMO BAR -->
 <div class="promo-bar">
-  <a class="hide-sm" href="asphalt.html#single-cracks"><strong>Buy 2, Get 1 FREE</strong> on 1-gallon jugs</a>
+  <a class="hide-sm" href="/asphalt#single-cracks"><strong>Buy 2, Get 1 FREE</strong> on 1-gallon jugs</a>
   <span class="dot" aria-hidden="true"></span>
-  <a class="hide-sm promo-blue" href="concrete.html"><strong>Buy 2, Get 1 FREE</strong> on Small Mix Master</a>
+  <a class="hide-sm promo-blue" href="/concrete"><strong>Buy 2, Get 1 FREE</strong> on Small Mix Master</a>
   <span class="dot" aria-hidden="true"></span>
   <span class="hide-sm">Leveling tool included with every order</span>
-  <a class="show-sm" href="shop.html"><strong>Buy 2, Get 1 FREE</strong> on 1-gal jugs &amp; Small Mix Master</a>
+  <a class="show-sm" href="/shop"><strong>Buy 2, Get 1 FREE</strong> on 1-gal jugs &amp; Small Mix Master</a>
 </div>
 
 <!-- HEADER -->
 <header class="site-header" id="top">
   <div class="container header-inner">
-    <a href="index.html" class="logo" aria-label="Tornado Crackfiller home">
+    <a href="/" class="logo" aria-label="Tornado Crackfiller home">
       <img src="assets/logo-trim.webp" alt="Tornado Crackfiller" width="278" height="131">
     </a>
     <nav class="main-nav" aria-label="Main">
-      <a href="asphalt.html">Asphalt</a>
-      <a href="concrete.html">Concrete</a>
-      <a href="shop.html">Shop All</a>
-      <a href="index.html#how-it-works">How It Works</a>
-      <a href="index.html#faq">FAQ</a>
-      <a href="index.html#contractors">Contractors</a>
+      <a href="/asphalt">Asphalt</a>
+      <a href="/concrete">Concrete</a>
+      <a href="/shop">Shop All</a>
+      <a href="/#how-it-works">How It Works</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#contractors">Contractors</a>
     </nav>
     <div class="header-actions">
-      <a href="shop.html" class="btn btn-primary btn-sm hide-sm">Shop Now</a>
+      <a href="/shop" class="btn btn-primary btn-sm hide-sm">Shop Now</a>
       <button class="cart-btn" type="button" aria-label="Open cart" onclick="openCart()">
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
       </button>
@@ -107,19 +107,19 @@
     </div>
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
-    <a href="asphalt.html">Asphalt</a>
-    <a href="concrete.html">Concrete</a>
-    <a href="shop.html">Shop All</a>
-    <a href="index.html#how-it-works">How It Works</a>
-    <a href="index.html#faq">FAQ</a>
-    <a href="index.html#contractors">Contractors &amp; Contact</a>
+    <a href="/asphalt">Asphalt</a>
+    <a href="/concrete">Concrete</a>
+    <a href="/shop">Shop All</a>
+    <a href="/#how-it-works">How It Works</a>
+    <a href="/#faq">FAQ</a>
+    <a href="/#contractors">Contractors &amp; Contact</a>
   </nav>
 </header>
 
 <main>
 
 <nav class="crumbs container" aria-label="Breadcrumb">
-  <a href="index.html">Home</a><span aria-hidden="true">/</span><a href="asphalt.html">Asphalt Repair</a><span aria-hidden="true">/</span><span aria-current="page">Gator-Nado</span>
+  <a href="/">Home</a><span aria-hidden="true">/</span><a href="/asphalt">Asphalt Repair</a><span aria-hidden="true">/</span><span aria-current="page">Gator-Nado</span>
 </nav>
 
 <!-- PRODUCT -->
@@ -142,20 +142,61 @@
       <div class="price"><span class="now">$259.00</span></div>
       <p class="pdp-intro">A trowel-grade, sand-reinforced crack filler for alligator cracking, where asphalt has broken into a web of connected cracks. Spread it with a squeegee or trowel to fill the cracks and lock the broken sections back together.</p>
       <ul class="ticks"><li>Sand built into the formula</li><li>Holds broken, webbed sections in place</li><li>Applies with a squeegee or trowel</li><li>Ready to use: no dilution</li></ul>
-      <div class="buy pdp-buy">
+      <p class="pdp-fit"><strong>Webbed, broken-up cracks?</strong> Gator-Nado is the right fix. <a href="#which-crack">Not sure? Compare the two</a> or, for one long crack, use <a href="/tornado-crackfiller-1-gallon">Tornado Crackfiller</a>.</p>
+      <div class="buy pdp-buy" id="top-buy">
         <shopify-context type="product" handle="gator-nado-crack-filler-5-gallon-bucket">
           <template>
             <button class="btn btn-primary btn-block btn-lg" onclick="addToCart(event)">Add to Cart · <shopify-money query="product.selectedOrFirstAvailableVariant.price"></shopify-money></button>
           </template>
         </shopify-context>
-        <a class="btn btn-primary btn-block btn-lg fallback-buy" data-handle="gator-nado-crack-filler-5-gallon-bucket" href="https://tornadocrackfiller.myshopify.com/products/gator-nado-crack-filler-5-gallon-bucket">Add to Cart — $259.00</a>
+        <a class="btn btn-primary btn-block btn-lg fallback-buy" data-handle="gator-nado-crack-filler-5-gallon-bucket" href="https://shop.tornadocrackfiller.com/products/gator-nado-crack-filler-5-gallon-bucket">Add to Cart — $259.00</a>
       </div>
       <ul class="pdp-notes">
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Secure checkout powered by Shopify</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Made by Pave-Tech LLC in Williamsburg, Ohio</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Buying in bulk? <a href="index.html#contractors">Ask about contractor pricing</a></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Buying in bulk? <a href="/#contractors">Ask about contractor pricing</a></li>
       </ul>
     </div>
+  </div>
+</section>
+
+<!-- WHICH CRACK: webbed (Gator-Nado) vs single (Tornado) -->
+<section class="section which-crack" id="which-crack" aria-labelledby="which-crack-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow dark">Pick the right filler</p>
+      <h2 id="which-crack-title">Webbed cracks or one long crack?</h2>
+      <p class="lead">Look at the damage from standing height. The pattern tells you which product to buy.</p>
+    </div>
+    <div class="which-grid">
+      <article class="which-card which-gator">
+        <img src="assets/crack-alligator.jpg" alt="Alligator cracking: many small connected cracks forming a web pattern in asphalt" width="800" height="1000" loading="lazy">
+        <div class="which-body">
+          <p class="which-tag">This product</p>
+          <h3>Webbed cracks: use Gator-Nado</h3>
+          <ul class="ticks">
+            <li>Many small cracks connected like a net or alligator skin</li>
+            <li>The surface is broken into small pieces</li>
+            <li>Spread across the whole area with a squeegee or trowel</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="#top-buy">Buy Gator-Nado</a>
+        </div>
+      </article>
+      <article class="which-card which-tornado">
+        <img src="assets/crack-single.jpg" alt="A single long crack running through asphalt" width="800" height="1000" loading="lazy">
+        <div class="which-body">
+          <p class="which-tag">Different product</p>
+          <h3>One long crack: use Tornado</h3>
+          <ul class="ticks">
+            <li>A single line or seam, with solid asphalt on both sides</li>
+            <li>Poured straight into the crack from the jug</li>
+            <li>1-gallon jug (Buy 2, Get 1 Free) or 5-gallon bucket</li>
+          </ul>
+          <a class="btn btn-outline btn-block" href="/tornado-crackfiller-1-gallon">See Tornado Crackfiller</a>
+        </div>
+      </article>
+    </div>
+    <p class="which-note">Have both? Fill the single cracks with Tornado and spread Gator-Nado over the webbed sections. <a href="#how-to-apply">Watch Gator-Nado go on</a> or <a href="/#contractors">ask us about your pavement</a>.</p>
   </div>
 </section>
 
@@ -262,7 +303,7 @@
       </details>
       <details>
         <summary>Tornado or Gator-Nado: which do I need?</summary>
-        <p>Use Tornado for individual cracks and seams. Use <a href="gator-nado-crackfiller.html">Gator-Nado</a> for "alligator" cracking, where the asphalt has broken into a web of connected cracks. Gator-Nado has sand built in and is spread with a squeegee or trowel to lock those sections together.</p>
+        <p>Use Tornado for individual cracks and seams. Use <a href="/gator-nado-crackfiller">Gator-Nado</a> for "alligator" cracking, where the asphalt has broken into a web of connected cracks. Gator-Nado has sand built in and is spread with a squeegee or trowel to lock those sections together.</p>
       </details>
       <details>
         <summary>What tools do I need?</summary>
@@ -278,7 +319,7 @@
       </details>
       <details>
         <summary>Can I use it on concrete?</summary>
-        <p>Tornado and Gator-Nado are made for asphalt pavement. For damaged concrete and masonry, use <a href="mix-master-concrete-repair.html">Mix Master Concrete Repair Mortar</a>, which patches, rebuilds and resurfaces concrete from a feather edge up to 1 inch (up to 4 inches when extended).</p>
+        <p>Tornado and Gator-Nado are made for asphalt pavement. For damaged concrete and masonry, use <a href="/mix-master-concrete-repair">Mix Master Concrete Repair Mortar</a>, which patches, rebuilds and resurfaces concrete from a feather edge up to 1 inch (up to 4 inches when extended).</p>
       </details>
     </div>
   </div>
@@ -292,21 +333,21 @@
       <h2>You might also need</h2>
     </div>
     <div class="related-grid">
-      <a class="related-card" href="tornado-crackfiller-1-gallon.html">
+      <a class="related-card" href="/tornado-crackfiller-1-gallon">
         <img src="assets/product-1gal.jpg" alt="Tornado Crackfiller 1-gallon jug" width="600" height="600" loading="lazy">
         <span class="size">1 Gallon Jug</span>
         <span class="related-name">Tornado Crackfiller 1 Gallon</span>
         <span class="related-price">$69.99</span>
         <span class="related-go">View product <span aria-hidden="true">→</span></span>
       </a>
-      <a class="related-card" href="tornado-crackfiller-5-gallon.html">
+      <a class="related-card" href="/tornado-crackfiller-5-gallon">
         <img src="assets/product-5gal.jpg" alt="Tornado Crackfiller 5-gallon bucket" width="600" height="600" loading="lazy">
         <span class="size">5 Gallon Bucket</span>
         <span class="related-name">Tornado Crackfiller 5 Gallon Bucket</span>
         <span class="related-price">$159.99</span>
         <span class="related-go">View product <span aria-hidden="true">→</span></span>
       </a>
-      <a class="related-card" href="mix-master-concrete-repair.html">
+      <a class="related-card" href="/mix-master-concrete-repair">
         <img src="assets/product-mixmaster.jpg" alt="Mix Master concrete repair mortar bucket" width="800" height="800" loading="lazy">
         <span class="size">Small · Medium · Large</span>
         <span class="related-name">Mix Master Concrete Repair Mortar</span>
@@ -328,27 +369,27 @@
     </div>
     <div>
       <h4>Shop</h4>
-      <a href="asphalt.html">Asphalt Repair</a>
-      <a href="concrete.html">Concrete Repair</a>
-      <a href="shop.html">Shop All</a>
-      <a href="tornado-crackfiller-1-gallon.html">Tornado Crackfiller 1 Gal</a>
-      <a href="tornado-crackfiller-5-gallon.html">Tornado Crackfiller 5 Gal</a>
-      <a href="gator-nado-crackfiller.html">Gator-Nado</a>
-      <a href="mix-master-concrete-repair.html">Mix Master</a>
+      <a href="/asphalt">Asphalt Repair</a>
+      <a href="/concrete">Concrete Repair</a>
+      <a href="/shop">Shop All</a>
+      <a href="/tornado-crackfiller-1-gallon">Tornado Crackfiller 1 Gal</a>
+      <a href="/tornado-crackfiller-5-gallon">Tornado Crackfiller 5 Gal</a>
+      <a href="/gator-nado-crackfiller">Gator-Nado</a>
+      <a href="/mix-master-concrete-repair">Mix Master</a>
     </div>
     <div>
       <h4>Help</h4>
-      <a href="index.html#how-it-works">How to Apply</a>
-      <a href="index.html#faq">FAQ</a>
-      <a href="index.html#contractors">Contact</a>
-      <a href="sds.html">Safety Data Sheet</a>
+      <a href="/#how-it-works">How to Apply</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#contractors">Contact</a>
+      <a href="/sds">Safety Data Sheet</a>
     </div>
     <div>
       <h4>Policies</h4>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms &amp; Conditions</a>
-      <a href="https://tornadocrackfiller.myshopify.com/policies/refund-policy">Returns</a>
-      <a href="https://tornadocrackfiller.myshopify.com/account">Order Status</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms &amp; Conditions</a>
+      <a href="/terms#returns">Returns</a>
+      <a href="https://shop.tornadocrackfiller.com/account">Order Status</a>
     </div>
   </div>
   <div class="container footer-bottom">

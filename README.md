@@ -12,3 +12,8 @@ Static site (HTML/CSS/JS, no build step). Products, cart and checkout come from 
 ## Before going live
 - Confirm the Buy 2 Get 1 Free promo, the address shown, and the phone/email.
 - Point `tornadocrackfiller.com` at Netlify. Keep Shopify on its myshopify domain (or a `shop.` subdomain) so checkout still works.
+
+## Checks
+Run `node tools/check-site.mjs` before pushing. It checks titles, descriptions, canonicals, the sitemap, internal links and #anchors, JSON-LD prices against `script.js`, the Tornado size/price table math, and the contractor form's Netlify fields. `tools/` is blocked from the public site in `_redirects`.
+
+Internal links use clean URLs (`/asphalt`, not `asphalt.html`) to match the canonical tags and sitemap.

@@ -1,6 +1,8 @@
 // ===== Shopify connection =====
 // The live store stays on Shopify; this site is the storefront.
-const SHOP_URL = 'https://tornadocrackfiller.myshopify.com';
+const SHOP_URL = 'https://tornadocrackfiller.myshopify.com'; // Storefront API calls
+// Links shoppers click go straight to the store's primary domain (the myshopify address redirects there).
+const SHOP_PUBLIC_URL = 'https://shop.tornadocrackfiller.com';
 
 // When Shopify's web components load, swap the fallback links for live add-to-cart buttons.
 if (window.customElements) {
@@ -26,13 +28,13 @@ window.openCart = function () {
   if (document.documentElement.classList.contains('wc-ready') && cart && cart.showModal) {
     cart.showModal();
   } else {
-    window.location.href = SHOP_URL + '/cart';
+    window.location.href = SHOP_PUBLIC_URL + '/cart';
   }
 };
 
 // Fallback buy links + policy links point at the Shopify store
-document.querySelectorAll('.fallback-buy').forEach(a => { a.href = SHOP_URL + '/products/' + a.dataset.handle; });
-document.querySelectorAll('.shop-link').forEach(a => { a.href = SHOP_URL + a.dataset.path; });
+document.querySelectorAll('.fallback-buy').forEach(a => { a.href = SHOP_PUBLIC_URL + '/products/' + a.dataset.handle; });
+document.querySelectorAll('.shop-link').forEach(a => { a.href = SHOP_PUBLIC_URL + a.dataset.path; });
 
 // ===== Mobile menu =====
 const menuBtn = document.querySelector('.menu-btn');
@@ -120,21 +122,21 @@ const DEMOS = {
     video: 'assets/video-tornado.mp4', poster: 'assets/video-tornado-poster.jpg',
     eyebrow: 'For single cracks', title: 'Tornado Crackfiller',
     text: 'Watch it pour straight from the jug into real driveway cracks and level off flush with the asphalt.',
-    shop: 'asphalt.html#single-cracks',
+    shop: '/asphalt#single-cracks',
     points: ['Ready to pour, no mixing', 'Matte finish that blends in', '1-gallon jug or 5-gallon bucket']
   },
   gator: {
     video: 'assets/video-gator.mp4', poster: 'assets/video-gator-poster.jpg',
     eyebrow: 'For alligator cracking', title: 'Gator-Nado Crackfiller',
     text: 'See the sand-reinforced formula spread across a webbed, broken-up section and lock it back together.',
-    shop: 'asphalt.html#alligator-cracking',
+    shop: '/asphalt#alligator-cracking',
     points: ['Sand built into the formula', 'Spread with a squeegee or trowel', 'Covers whole damaged areas']
   },
   concrete: {
     video: 'assets/video-mix.mp4', poster: 'assets/video-mix-poster.jpg',
     eyebrow: 'For damaged concrete', title: 'Mix Master Concrete Repair',
     text: 'Watch the two-part mortar get mixed and troweled into a cracked concrete slab.',
-    shop: 'concrete.html',
+    shop: '/concrete',
     points: ['Strong adhesion to concrete', 'Feather edge up to 1", or 4" extended', 'Small, medium and large kits']
   }
 };
@@ -193,15 +195,19 @@ document.querySelectorAll('.ba-slider').forEach(s => {
   input.addEventListener('input', () => s.style.setProperty('--pos', input.value + '%'));
 });
 
-// ===== Sticky mobile buy bar (shows after hero, hides at shop + footer) =====
+// ===== Sticky mobile buy bar (shows after hero, hides at shop, the contact form and footer) =====
 const sticky = document.querySelector('.sticky-buy');
 const hero = document.querySelector('.hero');
 const shop = document.getElementById('shop');
 if (sticky && hero && shop && 'IntersectionObserver' in window) {
-  let heroVisible = true, shopVisible = false;
-  const update = () => sticky.classList.toggle('show', !heroVisible && !shopVisible);
+  let heroVisible = true;
+  const hideAt = new Set();
+  const update = () => sticky.classList.toggle('show', !heroVisible && !hideAt.size);
   new IntersectionObserver(([e]) => { heroVisible = e.isIntersecting; update(); }).observe(hero);
-  new IntersectionObserver(([e]) => { shopVisible = e.isIntersecting; update(); }, { threshold: 0.05 }).observe(shop);
+  [shop, document.getElementById('contractors'), document.querySelector('.site-footer')].forEach(el => {
+    if (!el) return;
+    new IntersectionObserver(([e]) => { e.isIntersecting ? hideAt.add(el) : hideAt.delete(el); update(); }, { threshold: 0.05 }).observe(el);
+  });
 }
 
 // ===== Reveal on scroll =====
