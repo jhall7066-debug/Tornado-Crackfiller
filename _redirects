@@ -13,12 +13,16 @@
 /blogs/*                       /                301
 
 # Old Shopify policy, cart and account links
+# (the Shopify store has no refund or shipping policy page yet, so those go to the Terms sections)
 /policies/privacy-policy       /privacy                                                         301
 /policies/terms-of-service     /terms                                                           301
-/policies/refund-policy        https://tornadocrackfiller.myshopify.com/policies/refund-policy   301
-/policies/shipping-policy      https://tornadocrackfiller.myshopify.com/policies/shipping-policy 301
-/policies/*                    https://tornadocrackfiller.myshopify.com/policies/:splat          301
-/cart                          https://tornadocrackfiller.myshopify.com/cart                     301
-/cart/*                        https://tornadocrackfiller.myshopify.com/cart/:splat              301
-/account                       https://tornadocrackfiller.myshopify.com/account                  301
-/account/*                     https://tornadocrackfiller.myshopify.com/account/:splat           301
+/policies/refund-policy        /terms#returns   301
+/policies/shipping-policy      /terms#shipping  301
+/policies/*                    https://shop.tornadocrackfiller.com/policies/:splat          301
+/cart                          https://shop.tornadocrackfiller.com/cart                     301
+/cart/*                        https://shop.tornadocrackfiller.com/cart/:splat              301
+/account                       https://shop.tornadocrackfiller.com/account                  301
+/account/*                     https://shop.tornadocrackfiller.com/account/:splat           301
+
+# Repo-only files: keep the QA tools and old backups off the public site
+/tools/*                       /404.html                                                        404!

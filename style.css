@@ -756,3 +756,61 @@ a.finder-tab { text-decoration: none; }
 .bogo-note { margin: 12px 0 0; padding: 10px 14px; border-radius: 12px; background: #fff4e8; border: 1px solid var(--orange); font-family: var(--body); font-size: 14px; font-weight: 600; color: var(--ink); text-align: center; }
 .bogo-note p { margin: 0; }
 .bogo-note p + p { margin-top: 6px; }
+
+/* ===== Round 1 (Dec 2026): homepage quick routes ===== */
+.routes { background: var(--paper-2); border-top: 4px solid var(--orange); padding: 1.4rem 0 1.6rem; }
+.routes-title { font-size: clamp(1.4rem, 3vw, 1.9rem); text-align: center; margin-bottom: .9rem; }
+.routes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem; }
+.route { display: grid; grid-template-columns: 64px 1fr auto; align-items: center; gap: .9rem; padding: .7rem .9rem .7rem .7rem; min-height: 64px; background: #fff; border: 2px solid var(--line); border-left: 6px solid var(--orange); border-radius: 12px; color: var(--ink); text-decoration: none; box-shadow: 0 4px 14px rgba(0,0,0,.06); transition: transform .15s, box-shadow .15s, border-color .15s; }
+.route img { width: 64px; height: 64px; object-fit: cover; border-radius: 8px; }
+.route-text { display: grid; line-height: 1.25; min-width: 0; }
+.route-text strong { font-family: var(--display); font-weight: 400; font-size: 1.3rem; text-transform: uppercase; letter-spacing: .02em; }
+.route-text span { font-size: .85rem; color: var(--muted); }
+.route-text em { font-style: normal; font-weight: 700; font-size: .85rem; color: var(--orange-dark); }
+.route-gator { border-left-color: var(--gator); }
+.route-gator em { color: var(--gator); }
+.route-concrete { border-left-color: var(--deal-blue, #2f6fb5); }
+.route-concrete em { color: var(--deal-blue-dark, #1f4f86); }
+.route-go { font-size: 1.3rem; transition: transform .15s; }
+.route:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0,0,0,.12); }
+.route:hover .route-go { transform: translateX(4px); }
+.route:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+@media (max-width: 900px) { .routes-grid { grid-template-columns: 1fr; gap: .6rem; } .route { grid-template-columns: 56px 1fr auto; } .route img { width: 56px; height: 56px; } }
+@media (prefers-reduced-motion: reduce) { .route, .route-go { transition: none; } .route:hover { transform: none; } }
+
+/* ===== Round 1: Gator-Nado "webbed or single crack?" ===== */
+.pdp-fit { margin: 0 0 1rem; padding: .8rem 1rem; background: rgba(31,138,76,.08); border-left: 4px solid var(--gator); border-radius: 8px; font-size: .95rem; }
+.pdp-fit a { color: var(--gator); font-weight: 700; }
+.which-crack { background: var(--paper-2); }
+.which-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; max-width: 980px; margin: 0 auto; }
+.which-card { display: grid; grid-template-columns: 42% 1fr; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; border-top: 6px solid var(--gator); }
+.which-tornado { border-top-color: var(--orange); }
+.which-card img { width: 100%; height: 100%; min-height: 220px; object-fit: cover; }
+.which-body { padding: 1.2rem 1.2rem 1.3rem; display: flex; flex-direction: column; }
+.which-body h3 { font-size: 1.45rem; }
+.which-body .ticks { margin-bottom: 1rem; font-size: .93rem; }
+.which-body .btn { margin-top: auto; }
+.which-tag { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--gator); margin-bottom: .3rem; }
+.which-tornado .which-tag { color: var(--orange-dark); }
+.which-card .btn-outline { color: var(--ink); border-color: var(--ink); }
+.which-card .btn-outline:hover { background: var(--ink); color: #fff; }
+.which-note { text-align: center; max-width: 720px; margin: 1.6rem auto 0; color: var(--muted); }
+.which-note a { color: var(--orange-dark); font-weight: 600; }
+@media (max-width: 900px) { .which-grid { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .which-card { grid-template-columns: 1fr; } .which-card img { height: 200px; min-height: 0; } }
+
+/* ===== Round 1: Tornado size & price comparison ===== */
+.size-compare { background: var(--paper-2); }
+.size-table td { color: var(--ink) !important; font-variant-numeric: tabular-nums; }
+.size-table tbody th small { display: block; font-weight: 500; font-size: .82rem; color: var(--muted); margin-top: .15rem; }
+.size-table tbody th a { color: var(--orange-dark); font-weight: 700; }
+.size-table .deal-row { background: rgba(242,106,27,.07); }
+.size-table .deal-row th { box-shadow: inset 4px 0 0 var(--orange); }
+.size-note { font-size: .92rem; color: var(--muted); text-align: center; margin: 1rem auto 0; max-width: 680px; }
+.pdp-notes .deal-li { color: var(--ink); }
+.cat-compare-link { display: inline-block; margin-top: .6rem; color: var(--orange-dark); font-weight: 700; }
+@media (max-width: 640px) { .size-table th:first-child { text-align: left; } .size-table th, .size-table td { padding: .7rem .45rem; font-size: .85rem; } }
+.cat-compare { text-align: center; margin: 1rem 0 0; }
+.contact-form .optional { font-weight: 500; color: var(--muted); }
+.notfound h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+.size-table thead th:first-child { text-align: left; }
